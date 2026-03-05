@@ -1,0 +1,6 @@
+@LibBooking_TrackingSystemAPI_HostAddress = http://localhost:5116
+
+GET {{LibBooking_TrackingSystemAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
